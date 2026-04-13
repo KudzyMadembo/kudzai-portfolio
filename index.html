@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kudzai Madembo | Full Stack Developer & Data Analyst</title>
+  <meta name="description" content="Portfolio of Kudzai Madembo — Full Stack Developer, Data Analyst, and AWS Certified Solutions Architect.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>KM<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge" data-animate="fade-up">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 data-animate="fade-up" data-delay="100">
+        Hi, I'm <span class="gradient-text">Kudzai Madembo</span>
+      </h1>
+      <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+        <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
+      </p>
+      <p class="hero-description" data-animate="fade-up" data-delay="300">
+        Full Stack Developer & Data Analyst crafting high-performance web applications 
+        and turning complex data into actionable insights. AWS Certified Solutions Architect 
+        with 3+ years of experience delivering digital solutions.
+      </p>
+      <div class="hero-actions" data-animate="fade-up" data-delay="400">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+      <div class="hero-stats" data-animate="fade-up" data-delay="500">
+        <div class="stat">
+          <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Web Apps Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-count="100">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">On-Time Delivery</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" data-animate="fade-up" data-delay="600">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">01. About Me</span>
+        <h2>Building the Bridge Between <span class="gradient-text">Code & Data</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-animate="fade-up" data-delay="100">
+          <p>
+            I'm a Full Stack Developer and aspiring Data Scientist based in <strong>New Jersey</strong>, 
+            originally from <strong>Harare, Zimbabwe</strong>. I founded and ran 
+            <a href="https://23rd-tech.com" target="_blank" rel="noopener">23rd Technologies</a>, 
+            where I built digital solutions for startups and SMEs across Africa.
+          </p>
+          <p>
+            Currently pursuing my <strong>M.S. in Data Analytics & Visualization</strong> at 
+            Yeshiva University (4.0 GPA), I combine strong engineering fundamentals with a 
+            growing expertise in data science, statistical modeling, and cloud architecture.
+          </p>
+          <p>
+            I thrive at the intersection of software engineering and data — building systems 
+            that don't just work, but work <em>intelligently</em>. From serverless NLP platforms 
+            on AWS to algorithmic trading systems, I bring precision and purpose to every project.
+          </p>
+        </div>
+        <div class="about-details" data-animate="fade-up" data-delay="200">
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="detail-label">Location</span>
+              <span class="detail-value">New Jersey, USA</span>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="detail-label">Email</span>
+              <a href="mailto:kudzymad@gmail.com" class="detail-value detail-link">kudzymad@gmail.com</a>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <span class="detail-label">Phone (USA)</span>
+              <a href="tel:+12017369927" class="detail-value detail-link">+1 (201) 736-9927</a>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <span class="detail-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/kudzymad" target="_blank" rel="noopener" class="detail-value detail-link">linkedin.com/in/kudzymad</a>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fas fa-certificate"></i></div>
+            <div>
+              <span class="detail-label">Certification</span>
+              <span class="detail-value">AWS Solutions Architect</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">02. Experience</span>
+        <h2>Where I've <span class="gradient-text">Made an Impact</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-animate="fade-up" data-delay="100">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Full Stack Developer</h3>
+                <span class="timeline-company">23rd Technologies</span>
+              </div>
+              <span class="timeline-date">Nov 2022 – Aug 2025</span>
+            </div>
+            <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Harare, Zimbabwe</span>
+            <ul class="timeline-achievements">
+              <li>
+                <span class="achievement-metric">5+</span>
+                Built and deployed full-stack web applications for startups and SMEs using HTML, CSS, JavaScript, PHP, Node.js, Python, and Laravel — improving page load times and overall user experience
+              </li>
+              <li>
+                <span class="achievement-metric">~30%</span>
+                Designed and managed relational & NoSQL databases using MySQL, PostgreSQL, and MongoDB, improving query efficiency and ensuring reliable data access
+              </li>
+              <li>
+                <span class="achievement-metric">E2E</span>
+                Managed projects end-to-end, from client requirements gathering to deployment and maintenance, consistently delivering solutions on time
+              </li>
+              <li>
+                <span class="achievement-metric">UX</span>
+                Provided technical consulting by analysing application performance and user needs, improving system efficiency and increasing user engagement
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item" data-animate="fade-up" data-delay="200">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>IT Specialist (Internship)</h3>
+                <span class="timeline-company">MGS</span>
+              </div>
+              <span class="timeline-date">Dec 2021 – Aug 2022</span>
+            </div>
+            <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Harare, Zimbabwe</span>
+            <ul class="timeline-achievements">
+              <li>
+                <span class="achievement-metric">Data</span>
+                Collected, cleaned, and structured customer and sales data by designing and maintaining a relational database (MySQL), ensuring data quality and accessibility for analysis
+              </li>
+              <li>
+                <span class="achievement-metric">BI</span>
+                Analysed data using Tableau, developing interactive dashboards to identify purchasing patterns, customer segments, and revenue trends
+              </li>
+              <li>
+                <span class="achievement-metric">+30%</span>
+                Identified high-value enterprise clients and service demand trends, enabling targeted marketing and pricing strategies that contributed to a 30% increase in sales
+              </li>
+              <li>
+                <span class="achievement-metric">Dev</span>
+                Developed and maintained the front-end and back-end of an e-commerce platform using HTML, CSS, JavaScript, PHP, and MySQL for product sales and IT service transactions
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">03. Skills & Tools</span>
+        <h2>My <span class="gradient-text">Tech Stack</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category" data-animate="fade-up" data-delay="100">
+          <div class="skill-category-header">
+            <i class="fas fa-code"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">R</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-category" data-animate="fade-up" data-delay="200">
+          <div class="skill-category-header">
+            <i class="fas fa-layer-group"></i>
+            <h3>Frameworks & Libraries</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Laravel</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Express.js</span>
+          </div>
+        </div>
+        <div class="skill-category" data-animate="fade-up" data-delay="300">
+          <div class="skill-category-header">
+            <i class="fas fa-database"></i>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+          </div>
+        </div>
+        <div class="skill-category" data-animate="fade-up" data-delay="400">
+          <div class="skill-category-header">
+            <i class="fas fa-cloud"></i>
+            <h3>Cloud & DevOps</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Oracle Cloud</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+          </div>
+        </div>
+        <div class="skill-category" data-animate="fade-up" data-delay="500">
+          <div class="skill-category-header">
+            <i class="fas fa-chart-bar"></i>
+            <h3>Data & BI</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Tableau</span>
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">R Studio</span>
+            <span class="skill-tag">Statistical Modeling</span>
+          </div>
+        </div>
+        <div class="skill-category" data-animate="fade-up" data-delay="600">
+          <div class="skill-category-header">
+            <i class="fas fa-tools"></i>
+            <h3>Other</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">SEO</span>
+            <span class="skill-tag">Responsive Design</span>
+            <span class="skill-tag">Linux</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">04. Projects</span>
+        <h2>Featured <span class="gradient-text">Work</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card project-featured" data-animate="fade-up" data-delay="100">
+          <div class="project-image">
+            <div class="project-image-placeholder">
+              <i class="fab fa-aws"></i>
+              <span>aws-serverless-nlp</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-label">Featured Project</span>
+            <h3>Serverless NLP Review Platform</h3>
+            <p>
+              Built a serverless natural language processing platform on AWS using Amazon Comprehend 
+              and CDK. Processes and analyses text reviews at scale with fully managed infrastructure — 
+              no servers to maintain.
+            </p>
+            <div class="project-tech">
+              <span>TypeScript</span><span>AWS CDK</span><span>Amazon Comprehend</span><span>Lambda</span><span>S3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KudzyMadembo/aws-serverless-nlp-comprehend-cdk" target="_blank" rel="noopener" class="project-link">
+                <i class="fab fa-github"></i> Source Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate="fade-up" data-delay="200">
+          <div class="project-card-inner">
+            <div class="project-card-header">
+              <i class="fas fa-robot"></i>
+              <div class="project-card-links">
+                <a href="https://github.com/KudzyMadembo/forex_telegram_bot" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3>Algorithmic Trading System</h3>
+            <p>Designed a trading system that processes Telegram signals into structured data, with a custom backtesting engine evaluating strategy performance via financial metrics (return, Sharpe ratio, drawdown).</p>
+            <div class="project-tech">
+              <span>Python</span><span>Telegram API</span><span>Backtesting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate="fade-up" data-delay="300">
+          <div class="project-card-inner">
+            <div class="project-card-header">
+              <i class="fas fa-shield-alt"></i>
+              <div class="project-card-links">
+                <a href="https://github.com/KudzyMadembo/healthcare-breach-risk" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3>Healthcare Breach Risk Analysis</h3>
+            <p>Data-driven risk analysis platform for healthcare data breaches. Identifies vulnerability patterns and predicts breach risk factors using statistical modeling and visualization.</p>
+            <div class="project-tech">
+              <span>Python</span><span>Data Analysis</span><span>Risk Modeling</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate="fade-up" data-delay="400">
+          <div class="project-card-inner">
+            <div class="project-card-header">
+              <i class="fas fa-lock"></i>
+              <div class="project-card-links">
+                <a href="https://github.com/KudzyMadembo/saas-token-detection" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3>SaaS Token Detection</h3>
+            <p>Security tool for detecting exposed SaaS tokens and secrets in codebases and configurations, helping prevent unauthorized access and credential leaks.</p>
+            <div class="project-tech">
+              <span>Python</span><span>Security</span><span>Token Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate="fade-up" data-delay="500">
+          <div class="project-card-inner">
+            <div class="project-card-header">
+              <i class="fas fa-water"></i>
+              <div class="project-card-links">
+                <a href="https://jmr-trading.net" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3>JMR Trading</h3>
+            <p>Commercial water solutions company website featuring service showcases, client testimonials, contact forms, and a professional layout for mining, agriculture, and diaspora clients in Zimbabwe.</p>
+            <div class="project-tech">
+              <span>Web Design</span><span>JavaScript</span><span>Responsive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate="fade-up" data-delay="600">
+          <div class="project-card-inner">
+            <div class="project-card-header">
+              <i class="fas fa-globe"></i>
+              <div class="project-card-links">
+                <a href="https://23rd-tech.com" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3>23rd Technologies</h3>
+            <p>Founded and built the digital agency platform from the ground up — designed the website, managed client projects, and delivered full-stack web solutions for businesses across Zimbabwe.</p>
+            <div class="project-tech">
+              <span>HTML/CSS</span><span>JavaScript</span><span>PHP</span><span>Node.js</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate="fade-up" data-delay="700">
+          <div class="project-card-inner">
+            <div class="project-card-header">
+              <i class="fas fa-folder-open"></i>
+              <div class="project-card-links">
+                <a href="https://business-assets-valuers.com" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3>Business Assets Valuers</h3>
+            <p>Valuation firm website for accredited plant, machinery, and equipment appraisers across Australia & New Zealand — featuring service breakdowns, FAQ sections, and professional accreditation showcases.</p>
+            <div class="project-tech">
+              <span>Web Design</span><span>PHP</span><span>CSS</span><span>Responsive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate="fade-up" data-delay="800">
+          <div class="project-card-inner">
+            <div class="project-card-header">
+              <i class="fas fa-folder-open"></i>
+              <div class="project-card-links">
+                <a href="https://tunyafrica.com" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3>Tuny Africa</h3>
+            <p>Digital platform connecting African businesses with global audiences, featuring e-commerce functionality.</p>
+            <div class="project-tech">
+              <span>Web Design</span><span>JavaScript</span><span>PHP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate="fade-up" data-delay="900">
+          <div class="project-card-inner">
+            <div class="project-card-header">
+              <i class="fas fa-folder-open"></i>
+              <div class="project-card-links">
+                <a href="https://chiredzicentralacademy.com" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3>Chiredzi Central Academy</h3>
+            <p>School website for a Form 1–6 academy in Zimbabwe offering ZIMSEC & Cambridge pathways — with teacher profiles, image gallery, event calendar, newsletter signup, and a comfort daycare section.</p>
+            <div class="project-tech">
+              <span>Web Design</span><span>JavaScript</span><span>CSS</span><span>Responsive</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">05. Education</span>
+        <h2>Academic <span class="gradient-text">Background</span></h2>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card" data-animate="fade-up" data-delay="100">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-info">
+            <h3>M.S. Data Analytics & Visualization</h3>
+            <span class="edu-school">Yeshiva University, Katz School of Science and Health</span>
+            <span class="edu-location"><i class="fas fa-map-marker-alt"></i> New York, NY</span>
+            <div class="edu-meta">
+              <span class="edu-gpa"><i class="fas fa-star"></i> GPA: 4.0</span>
+              <span class="edu-date">Expected May 2027</span>
+            </div>
+          </div>
+        </div>
+        <div class="edu-card" data-animate="fade-up" data-delay="200">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-info">
+            <h3>B.S. Honors in Computer Science</h3>
+            <span class="edu-school">University of Zimbabwe</span>
+            <span class="edu-location"><i class="fas fa-map-marker-alt"></i> Harare, Zimbabwe</span>
+            <div class="edu-meta">
+              <span class="edu-gpa"><i class="fas fa-star"></i> GPA: 3.5</span>
+              <span class="edu-date">Graduated July 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="certifications" data-animate="fade-up" data-delay="300">
+        <h3>Certifications & Memberships</h3>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <i class="fab fa-aws"></i>
+            <span>AWS Certified Solutions Architect – Associate</span>
+          </div>
+          <div class="cert-card">
+            <i class="fas fa-users"></i>
+            <span>Association for Computing Machinery (ACM)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">06. Contact</span>
+        <h2>Let's Work <span class="gradient-text">Together</span></h2>
+      </div>
+      <div class="contact-content" data-animate="fade-up" data-delay="100">
+        <p class="contact-text">
+          I'm currently open to new opportunities — whether it's a full-time role, freelance project, 
+          or collaboration. If you have a question or just want to say hi, my inbox is always open.
+        </p>
+        <div class="contact-buttons">
+          <a href="mailto:kudzymad@gmail.com" class="btn btn-primary btn-lg">
+            <i class="fas fa-envelope"></i>
+            <span>kudzymad@gmail.com</span>
+          </a>
+          <a href="tel:+12017369927" class="btn btn-outline btn-lg">
+            <i class="fas fa-phone-alt"></i>
+            <span>+1 (201) 736-9927</span>
+          </a>
+          <a href="https://wa.me/12017369927" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp (USA)</span>
+          </a>
+          <a href="https://wa.me/263775305340" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp (ZIM)</span>
+          </a>
+        </div>
+        <div class="contact-socials">
+          <a href="mailto:kudzymad@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/kudzymad" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/KudzyMadembo" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://23rd-tech.com" target="_blank" rel="noopener" aria-label="23rd Tech"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by <strong>Kudzai Madembo</strong></p>
+      <p class="footer-sub">&copy; 2026. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
